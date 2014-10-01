@@ -26,8 +26,8 @@ Note: It is vitally important that the class defined within the file has the sam
 Commit the file to your local repository and submit a pull request to have the new area reviewed for inclusion.
 
 ### See Also:  
-[[Building Guide - Rooms|room]]  
-[[Building Guide - Area Guidelines|area-guidelines]]  
-[[Building Guide - Scenery|scenery]]  
-[[Building Guide - Links|links]]  
+[[Building Guide : Room]]  
+[[Building Guide : Area Guidelines]]  
+[[Building Guide : Scenery]]  
+[[Building Guide : Links]]  
 
