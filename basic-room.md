@@ -1,3 +1,5 @@
+A guide to creating your first room. This guide assumes that you understand how to fork a repository, commit changes, and submit pull requests. If you do not, refer to <https://help.github.com/> first. In this guide, you will create a basic room with no contents or links.
+
 ### Fork the Database Repository  
 Find the database repository at <https://github.com/Reddit-Mud/RMUD-DB>. Create your own fork of this repository. You will submit your finished area for inclusion in the game by submitting a pull request to this repository.
 
