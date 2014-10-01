@@ -20,6 +20,6 @@ Links are connections between rooms. Links can be in any of the following direct
         STARBOARD,
         FORE,
         AFT,
-        }
+    }
 
 Links can optionally include doors. If the door implements [[OpenableRules]] or [[LockableRules]], the [[go]] command will handle them properly.
