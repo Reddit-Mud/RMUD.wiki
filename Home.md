@@ -9,4 +9,4 @@ Welcome to the RMUD wiki!
 # Who are we?
 
 ## Building Guide
-[[Creating a basic room|basic-room]]
+[[Creating a your first room|basic-room]]
