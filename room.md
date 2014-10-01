@@ -1,6 +1,6 @@
-### Properties of the Room type
+### Rooms
 
-Room implements Container and Described.
+Rooms are one of the basic [[MudObject]]s that make up the game world. Almost everything in the game world is either a [[thing]] or a room. All rooms have some basic properties.
 
 * String Short - The name of the room that is displayed at the beginning of the locale description.
 * DescriptiveText Long - The long description of the room.
