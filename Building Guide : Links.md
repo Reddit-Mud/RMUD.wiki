@@ -22,4 +22,4 @@ Links are connections between rooms. Links can be in any of the following direct
         AFT,
     }
 
-Links can optionally include doors. If the door implements [[OpenableRules]] or [[LockableRules]], the [[go]] command will handle them properly.
+Links can optionally include doors. If the door implements [[OpenableRules|Commands : Open Close]] or [[LockableRules|Commands : Lock Unlock]], the [[go|Commands : Go]] command will handle them properly.
