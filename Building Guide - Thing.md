@@ -1,6 +1,6 @@
 ### Things
 
-Things are one of the basic [[MudObject]]s that make up the game world. Almost everything in the game world is either a thing or a [[room]]. All things have some basic properties.
+Things are one of the basic [[MudObjects|Building Guide - MudObject]] that make up the game world. Almost everything in the game world is either a thing or a [[room|Building Guide - Room]]. All things have some basic properties.
 
 * String Short - The name of the object, for example 'red apple'.
 * DescriptiveText Long - The description, for example "There is a single bite missing from this otherwise shiny red apple."
@@ -10,7 +10,7 @@ Things are one of the basic [[MudObject]]s that make up the game world. Almost e
 * NounList Nouns - The list of words used for matching this object. For example, "red", "apple".
 * MudObject Location - The room, player, or other container this object is currently inside.
 
-Things can implement [[rules]] to govern how they behave. For example, [[actor]]s implement [[TakeRules]] to prevent them being taken.
+Things can implement [[rules|Building Guide - Rules]] to govern how they behave. For example, [[actors|Building Guide - Actor]] implement [[TakeRules|Building Guide - Take]] to prevent them being taken.
 
 You don't need to create a new subclass for most basic things. The constructor `Thing(String Short, String Long)` will create an object for you with the appropriate nouns and article.
 
