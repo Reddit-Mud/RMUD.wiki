@@ -10,7 +10,7 @@ Things are one of the basic [[MudObjects|Building Guide : MudObject]] that make 
 * NounList Nouns - The list of words used for matching this object. For example, "red", "apple".
 * MudObject Location - The room, player, or other container this object is currently inside.
 
-Things can implement [[rules|Building Guide : Rules]] to govern how they behave. For example, [[actors|Building Guide : Actor]] implement [[TakeRules|Building Guide : Take]] to prevent them being taken.
+Things can implement [[rules|Building Guide : Rules]] to govern how they behave. For example, [[actors|Building Guide : Actor]] implement [[TakeRules|Commands : Take]] to prevent them being taken.
 
 You don't need to create a new subclass for most basic things. The constructor `Thing(String Short, String Long)` will create an object for you with the appropriate nouns and article.
 
