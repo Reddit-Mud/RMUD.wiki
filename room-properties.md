@@ -19,5 +19,5 @@ Opening a link does not open a link back from the other room.
 
 ### See Also:
 [[links]]  
-[[scenery]]
+[[scenery]]  
 [[things]]  
